@@ -104,3 +104,10 @@ Zero external dependencies. Tests live in `levenshtein/levenshtein_test.go`.
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/48588109b63377e3fc8e
+- 📝 dev.to: https://dev.to/sendotltd/a-fuzzy-finder-cli-in-go-two-row-edit-distance-unicode-correctness-and-mutex-free-concurrency-2209
+<!-- /sen-publish:links -->
